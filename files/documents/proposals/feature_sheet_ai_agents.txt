@@ -1,0 +1,22 @@
+Product Feature Sheet: AI Agents
+
+Overview:
+AI Agents automate repetitive service and operational workflows. They are designed to collect information, answer common questions, trigger predefined actions, and escalate complex cases to human staff.
+
+Main Features:
+- Automated conversation handling
+- Workflow triggers based on rules or events
+- Customer information collection
+- Internal task creation
+- Escalation to human teams
+- API integrations with CRM and ticketing systems
+
+Example Use Cases:
+- Support triage
+- Appointment coordination
+- Lead qualification
+- Status update automation
+- Internal service request handling
+
+Operational Notes:
+AI Agents perform best when the escalation rules, source data, and allowed actions are clearly defined.

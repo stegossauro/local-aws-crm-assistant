@@ -1,0 +1,578 @@
+[
+  {
+    "thread_id": "THREAD-001",
+    "customer_id": "CUST-008",
+    "company_name": "Sunrise Education Group",
+    "subject": "Questions about onboarding - Sunrise Education Group",
+    "messages": [
+      {
+        "from_name": "Huda Rashid",
+        "from_email": "huda.rashid@sunriseedu.ae",
+        "to_name": "Khalid",
+        "to_email": "khalid@otech.one",
+        "timestamp": "2025-04-27 11:00",
+        "body": "Following our last call, I wanted to share a few points from our internal review. We are mainly evaluating Student/Parent CRM. We need to understand pricing for the initial rollout versus future expansion. Budget looks possible, but we need a final scope first."
+      },
+      {
+        "from_name": "Khalid",
+        "from_email": "khalid@otech.one",
+        "to_name": "Huda Rashid",
+        "to_email": "huda.rashid@sunriseedu.ae",
+        "timestamp": "2025-04-27 16:00",
+        "body": "Hi Huda Rashid, thanks for the message. Implementation usually depends on the integration scope, data readiness, and workflow complexity. We can also share a more detailed proposal with pricing and implementation steps. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Huda Rashid",
+        "from_email": "huda.rashid@sunriseedu.ae",
+        "to_name": "Khalid",
+        "to_email": "khalid@otech.one",
+        "timestamp": "2025-04-28 13:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in Student/Parent CRM."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-002",
+    "customer_id": "CUST-027",
+    "company_name": "FreshFork Restaurants",
+    "subject": "Request for proposal update - FreshFork Restaurants",
+    "messages": [
+      {
+        "from_name": "Majed Ayoub",
+        "from_email": "majed.ayoub@freshfork.ae",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-06 09:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating CRM + Feedback Analysis. We want to know whether WhatsApp, Instagram, and email can all be managed in one workspace. Budget looks possible, but we need a final scope first."
+      },
+      {
+        "from_name": "Maya",
+        "from_email": "maya@otech.one",
+        "to_name": "Majed Ayoub",
+        "to_email": "majed.ayoub@freshfork.ae",
+        "timestamp": "2025-04-06 14:00",
+        "body": "Hi Majed Ayoub, thanks for the message. Yes, onboarding support and training sessions are included as part of the implementation phase. Implementation usually depends on the integration scope, data readiness, and workflow complexity. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Majed Ayoub",
+        "from_email": "majed.ayoub@freshfork.ae",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-07 11:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Feedback Analysis."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-003",
+    "customer_id": "CUST-003",
+    "company_name": "NovaFoods Distribution",
+    "subject": "Next steps after discovery call - NovaFoods Distribution",
+    "messages": [
+      {
+        "from_name": "Rami Salim",
+        "from_email": "rami.salim@novafoods.sa",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-06 13:00",
+        "body": "Our team discussed the proposal and wants clarification before moving ahead. We are mainly evaluating CRM Automation. We want to know whether WhatsApp, Instagram, and email can all be managed in one workspace. Our legal team may also ask for security documentation."
+      },
+      {
+        "from_name": "Maya",
+        "from_email": "maya@otech.one",
+        "to_name": "Rami Salim",
+        "to_email": "rami.salim@novafoods.sa",
+        "timestamp": "2025-04-06 18:00",
+        "body": "Hi Rami Salim, thanks for the message. AI Agents can handle routine steps and escalate complex issues to human staff when required. AllMessage supports WhatsApp, Instagram, Facebook Messenger, web chat, and email in a unified workflow. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Rami Salim",
+        "from_email": "rami.salim@novafoods.sa",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-07 15:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM Automation."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-004",
+    "customer_id": "CUST-049",
+    "company_name": "Inspire Properties Group",
+    "subject": "Follow-up after demo - Inspire Properties Group",
+    "messages": [
+      {
+        "from_name": "Dalia Murad",
+        "from_email": "dalia.murad@inspireproperties.sa",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-14 13:00",
+        "body": "We reviewed the material internally and have a few follow-up questions. We are mainly evaluating CRM + Broker Management. We want to know whether WhatsApp, Instagram, and email can all be managed in one workspace. We are comparing this with one other vendor and need a clear breakdown. One manager expects launch within 2 weeks."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Dalia Murad",
+        "to_email": "dalia.murad@inspireproperties.sa",
+        "timestamp": "2025-04-14 18:00",
+        "body": "Hi Dalia Murad, thanks for the message. AI Agents can handle routine steps and escalate complex issues to human staff when required. We can also share a more detailed proposal with pricing and implementation steps. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Dalia Murad",
+        "from_email": "dalia.murad@inspireproperties.sa",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-15 15:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Broker Management."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-005",
+    "customer_id": "CUST-021",
+    "company_name": "CitySpark Events",
+    "subject": "Questions about onboarding - CitySpark Events",
+    "messages": [
+      {
+        "from_name": "Reem Taha",
+        "from_email": "reem.taha@cityspark.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-22 09:00",
+        "body": "We are interested in the solution but need more detail on implementation. We are mainly evaluating CRM + Campaign Tracking. We need to understand pricing for the initial rollout versus future expansion. Our legal team may also ask for security documentation."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Reem Taha",
+        "to_email": "reem.taha@cityspark.ae",
+        "timestamp": "2025-03-22 14:00",
+        "body": "Hi Reem Taha, thanks for the message. We can provide a phased rollout option if your team wants to start smaller. Yes, onboarding support and training sessions are included as part of the implementation phase. Let us know if you want us to prepare a follow-up session or a revised proposal. For a more complex scope, implementation may take 4 to 6 weeks."
+      },
+      {
+        "from_name": "Reem Taha",
+        "from_email": "reem.taha@cityspark.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-23 11:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Campaign Tracking."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-006",
+    "customer_id": "CUST-029",
+    "company_name": "VisionWorks Optics",
+    "subject": "Need pricing clarification - VisionWorks Optics",
+    "messages": [
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-05-01 14:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating CRM + Loyalty Program. Can AI Agents escalate to a human team member when needed? We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Hiba Kassem",
+        "to_email": "hiba.kassem@visionworks.bh",
+        "timestamp": "2025-05-01 19:00",
+        "body": "Hi Hiba Kassem, thanks for the message. Argo Engine can process structured and unstructured documents, including scanned PDFs and multi-page files. AI Agents can handle routine steps and escalate complex issues to human staff when required. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-05-02 16:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Loyalty Program."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-007",
+    "customer_id": "CUST-029",
+    "company_name": "VisionWorks Optics",
+    "subject": "Question about implementation timeline - VisionWorks Optics",
+    "messages": [
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-23 09:00",
+        "body": "Following our last call, I wanted to share a few points from our internal review. We are mainly evaluating CRM + Loyalty Program. Can you confirm how long implementation usually takes for our setup? We will likely need approval from operations before final confirmation."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Hiba Kassem",
+        "to_email": "hiba.kassem@visionworks.bh",
+        "timestamp": "2025-03-23 14:00",
+        "body": "Hi Hiba Kassem, thanks for the message. We can also share a more detailed proposal with pricing and implementation steps. AI Agents can handle routine steps and escalate complex issues to human staff when required. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-24 11:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Loyalty Program."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-008",
+    "customer_id": "CUST-013",
+    "company_name": "SilverLine Auto Parts Group",
+    "subject": "Support workflow questions - SilverLine Auto Parts",
+    "messages": [
+      {
+        "from_name": "Hassan Qureshi",
+        "from_email": "hassan.qureshi@silverlineauto.sa",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-02 10:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating CRM + Inventory Alerts. Would Argo Engine be able to process scanned PDFs from multiple branches? The project is being prioritized, but timeline clarity matters."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Hassan Qureshi",
+        "to_email": "hassan.qureshi@silverlineauto.sa",
+        "timestamp": "2025-03-02 15:00",
+        "body": "Hi Hassan Qureshi, thanks for the message. Yes, onboarding support and training sessions are included as part of the implementation phase. We can also share a more detailed proposal with pricing and implementation steps. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Hassan Qureshi",
+        "from_email": "hassan.qureshi@silverlineauto.sa",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-03 12:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Inventory Alerts."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-009",
+    "customer_id": "CUST-032",
+    "company_name": "TerraNova Agriculture",
+    "subject": "Request for proposal update - TerraNova Agriculture",
+    "messages": [
+      {
+        "from_name": "Basel Hariri",
+        "from_email": "basel.hariri@terranovaagri.sa",
+        "to_name": "Khalid",
+        "to_email": "khalid@otech.one",
+        "timestamp": "2025-04-21 12:00",
+        "body": "Our team discussed the proposal and wants clarification before moving ahead. We are mainly evaluating Field Sales CRM. Does your team help with data migration from the current platform? We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Khalid",
+        "from_email": "khalid@otech.one",
+        "to_name": "Basel Hariri",
+        "to_email": "basel.hariri@terranovaagri.sa",
+        "timestamp": "2025-04-21 17:00",
+        "body": "Hi Basel Hariri, thanks for the message. Implementation usually depends on the integration scope, data readiness, and workflow complexity. Implementation usually depends on the integration scope, data readiness, and workflow complexity. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Basel Hariri",
+        "from_email": "basel.hariri@terranovaagri.sa",
+        "to_name": "Khalid",
+        "to_email": "khalid@otech.one",
+        "timestamp": "2025-04-22 14:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in Field Sales CRM."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-010",
+    "customer_id": "CUST-050",
+    "company_name": "ZenCare Wellness",
+    "subject": "Support workflow questions - ZenCare Wellness",
+    "messages": [
+      {
+        "from_name": "Shirin Adel",
+        "from_email": "shirin.adel@zencarewellness.ae",
+        "to_name": "Omar",
+        "to_email": "omar@otech.one",
+        "timestamp": "2025-05-05 14:00",
+        "body": "We are interested in the solution but need more detail on implementation. We are mainly evaluating CRM + Client Retention Automation. Please clarify whether training is included during onboarding. Budget looks possible, but we need a final scope first."
+      },
+      {
+        "from_name": "Omar",
+        "from_email": "omar@otech.one",
+        "to_name": "Shirin Adel",
+        "to_email": "shirin.adel@zencarewellness.ae",
+        "timestamp": "2025-05-05 19:00",
+        "body": "Hi Shirin Adel, thanks for the message. We can also share a more detailed proposal with pricing and implementation steps. We can provide a phased rollout option if your team wants to start smaller. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Shirin Adel",
+        "from_email": "shirin.adel@zencarewellness.ae",
+        "to_name": "Omar",
+        "to_email": "omar@otech.one",
+        "timestamp": "2025-05-06 16:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Client Retention Automation."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-011",
+    "customer_id": "CUST-021",
+    "company_name": "CitySpark Events",
+    "subject": "Support workflow questions - CitySpark Events",
+    "messages": [
+      {
+        "from_name": "Reem Taha",
+        "from_email": "reem.taha@cityspark.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-05-02 11:00",
+        "body": "Following our last call, I wanted to share a few points from our internal review. We are mainly evaluating CRM + Campaign Tracking. Would Argo Engine be able to process scanned PDFs from multiple branches? Our legal team may also ask for security documentation."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Reem Taha",
+        "to_email": "reem.taha@cityspark.ae",
+        "timestamp": "2025-05-02 16:00",
+        "body": "Hi Reem Taha, thanks for the message. AllMessage supports WhatsApp, Instagram, Facebook Messenger, web chat, and email in a unified workflow. Argo Engine can process structured and unstructured documents, including scanned PDFs and multi-page files. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Reem Taha",
+        "from_email": "reem.taha@cityspark.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-05-03 13:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Campaign Tracking. Also, our finance team thinks pricing was described differently in the last call."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-012",
+    "customer_id": "CUST-007",
+    "company_name": "Orbit Tech Supplies",
+    "subject": "Support workflow questions - Orbit Tech Supplies",
+    "messages": [
+      {
+        "from_name": "Yousef Rahman",
+        "from_email": "yousef.rahman@orbittech.om",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-04 11:00",
+        "body": "We are interested in the solution but need more detail on implementation. We are mainly evaluating CRM + Ticketing. Please clarify whether training is included during onboarding. We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Maya",
+        "from_email": "maya@otech.one",
+        "to_name": "Yousef Rahman",
+        "to_email": "yousef.rahman@orbittech.om",
+        "timestamp": "2025-04-04 16:00",
+        "body": "Hi Yousef Rahman, thanks for the message. We can also share a more detailed proposal with pricing and implementation steps. AllMessage supports WhatsApp, Instagram, Facebook Messenger, web chat, and email in a unified workflow. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Yousef Rahman",
+        "from_email": "yousef.rahman@orbittech.om",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-05 13:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Ticketing."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-013",
+    "customer_id": "CUST-033",
+    "company_name": "LoopPay Technologies",
+    "subject": "Questions about onboarding - LoopPay Technologies",
+    "messages": [
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-10 11:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating CRM + KYC Workflow. Can AI Agents escalate to a human team member when needed? We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Sarah Elamin",
+        "to_email": "sarah.elamin@looppay.ae",
+        "timestamp": "2025-03-10 16:00",
+        "body": "Hi Sarah Elamin, thanks for the message. The CRM platform can be configured to match your workflow and integrated with existing systems through APIs. AllMessage supports WhatsApp, Instagram, Facebook Messenger, web chat, and email in a unified workflow. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-03-11 13:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + KYC Workflow."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-014",
+    "customer_id": "CUST-033",
+    "company_name": "LoopPay Technologies",
+    "subject": "Question about implementation timeline - LoopPay Technologies",
+    "messages": [
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-07 12:00",
+        "body": "Following our last call, I wanted to share a few points from our internal review. We are mainly evaluating CRM + KYC Workflow. Can AI Agents escalate to a human team member when needed? We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Sarah Elamin",
+        "to_email": "sarah.elamin@looppay.ae",
+        "timestamp": "2025-04-07 17:00",
+        "body": "Hi Sarah Elamin, thanks for the message. We can provide a phased rollout option if your team wants to start smaller. Implementation usually depends on the integration scope, data readiness, and workflow complexity. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-08 14:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + KYC Workflow."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-015",
+    "customer_id": "CUST-033",
+    "company_name": "LoopPay Technologies",
+    "subject": "Integration requirements - LoopPay Technologies",
+    "messages": [
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-14 10:00",
+        "body": "We reviewed the material internally and have a few follow-up questions. We are mainly evaluating CRM + KYC Workflow. Can AI Agents escalate to a human team member when needed? The project is being prioritized, but timeline clarity matters."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Sarah Elamin",
+        "to_email": "sarah.elamin@looppay.ae",
+        "timestamp": "2025-04-14 15:00",
+        "body": "Hello Sarah Elamin, thanks for the message. Argo Engine can process structured and unstructured documents, including scanned PDFs and multi-page files. AI Agents can handle routine steps and escalate complex issues to human staff when required. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Sarah Elamin",
+        "from_email": "sarah.elamin@looppay.ae",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-15 12:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + KYC Workflow."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-016",
+    "customer_id": "CUST-029",
+    "company_name": "VisionWorks Optics",
+    "subject": "Follow-up after demo - VisionWorks Optics",
+    "messages": [
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-23 12:00",
+        "body": "Our team discussed the proposal and wants clarification before moving ahead. We are mainly evaluating CRM + Loyalty Program. We want to know whether WhatsApp, Instagram, and email can all be managed in one workspace. Budget looks possible, but we need a final scope first."
+      },
+      {
+        "from_name": "Sara",
+        "from_email": "sara@otech.one",
+        "to_name": "Hiba Kassem",
+        "to_email": "hiba.kassem@visionworks.bh",
+        "timestamp": "2025-04-23 17:00",
+        "body": "Hi Hiba Kassem, thanks for the message. Implementation usually depends on the integration scope, data readiness, and workflow complexity. AI Agents can handle routine steps and escalate complex issues to human staff when required. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Hiba Kassem",
+        "from_email": "hiba.kassem@visionworks.bh",
+        "to_name": "Sara",
+        "to_email": "sara@otech.one",
+        "timestamp": "2025-04-24 14:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Loyalty Program."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-017",
+    "customer_id": "CUST-006",
+    "company_name": "BlueWave Real Estate",
+    "subject": "Re: Follow-up after demo - BlueWave Real Estate",
+    "messages": [
+      {
+        "from_name": "Nour Alami",
+        "from_email": "nour.alami@bluewaveprop.ae",
+        "to_name": "Omar",
+        "to_email": "omar@otech.one",
+        "timestamp": "2025-03-17 13:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating Sales CRM. We want to know whether WhatsApp, Instagram, and email can all be managed in one workspace. We are comparing this with one other vendor and need a clear breakdown."
+      },
+      {
+        "from_name": "Omar",
+        "from_email": "omar@otech.one",
+        "to_name": "Nour Alami",
+        "to_email": "nour.alami@bluewaveprop.ae",
+        "timestamp": "2025-03-17 18:00",
+        "body": "Hi Nour Alami, thanks for the message. AllMessage supports WhatsApp, Instagram, Facebook Messenger, web chat, and email in a unified workflow. We can also share a more detailed proposal with pricing and implementation steps. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Nour Alami",
+        "from_email": "nour.alami@bluewaveprop.ae",
+        "to_name": "Omar",
+        "to_email": "omar@otech.one",
+        "timestamp": "2025-03-18 15:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in Sales CRM."
+      }
+    ]
+  },
+  {
+    "thread_id": "THREAD-018",
+    "customer_id": "CUST-039",
+    "company_name": "Moonlight Fashion",
+    "subject": "Integration requirements - Moonlight Fashion",
+    "messages": [
+      {
+        "from_name": "Alya Karim",
+        "from_email": "alya.karim@moonlightfashion.qa",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-06 12:00",
+        "body": "Thanks again for the demo earlier this week. We are mainly evaluating CRM + Customer Segmentation. Does your team help with data migration from the current platform? Our legal team may also ask for security documentation."
+      },
+      {
+        "from_name": "Maya",
+        "from_email": "maya@otech.one",
+        "to_name": "Alya Karim",
+        "to_email": "alya.karim@moonlightfashion.qa",
+        "timestamp": "2025-04-06 17:00",
+        "body": "Hi Alya Karim, thanks for the message. We can also share a more detailed proposal with pricing and implementation steps. The CRM platform can be configured to match your workflow and integrated with existing systems through APIs. Let us know if you want us to prepare a follow-up session or a revised proposal."
+      },
+      {
+        "from_name": "Alya Karim",
+        "from_email": "alya.karim@moonlightfashion.qa",
+        "to_name": "Maya",
+        "to_email": "maya@otech.one",
+        "timestamp": "2025-04-07 14:00",
+        "body": "Thanks, that helps. Please send the next version with a clearer scope, timeline, and estimated onboarding effort. Our team is especially interested in CRM + Customer Segmentation."
+      }
+    ]
+  }
+]

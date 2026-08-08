@@ -1,0 +1,19 @@
+Client: WestGate Electronics
+Customer ID: CUST-041
+Date: 2025-02-14 12:30
+Industry: Electronics
+Country: Kuwait
+Attendees: Sara, Product Team, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed support SLA expectations and how it fits the client's current process.
+- Client asked about data migration planning and whether it can be delivered in phases.
+- Team reviewed expectations around AI chatbot deployment.
+- There was also discussion around lead assignment rules.
+- Main concern: implementation timeline is unclear
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Send integration checklist
+- Book technical workshop next week

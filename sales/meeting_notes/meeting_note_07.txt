@@ -1,0 +1,19 @@
+Client: Elite Dental Center
+Customer ID: CUST-024
+Date: 2025-03-11 15:15
+Industry: Healthcare
+Country: UAE
+Attendees: Khalid, Solutions Engineer, Client Contact, Operations Lead
+
+Meeting Summary:
+- Discussed support SLA expectations and how it fits the client's current process.
+- Client asked about AI chatbot deployment and whether it can be delivered in phases.
+- Team reviewed expectations around branch-level permissions.
+- There was also discussion around CRM workflow automation.
+- Main concern: data hosting needs legal review
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: Some parts of the call were rushed.
+
+Next Steps:
+- Prepare branch-level dashboard mockup
+- Arrange pilot scope discussion

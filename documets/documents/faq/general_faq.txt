@@ -1,0 +1,16 @@
+General FAQ
+
+Q: What does the company platform do?
+A: The platform provides tools for managing customer communication, workflow automation, document processing, and customer relationship management. Businesses can centralize operations and reduce manual effort by using these services together.
+
+Q: Which messaging channels are supported?
+A: The AllMessage platform supports WhatsApp, Instagram, Facebook Messenger, web chat, and email messaging.
+
+Q: Can the platform be integrated with existing systems?
+A: Yes. Most components provide APIs that allow integration with CRM systems, databases, internal services, and third-party applications.
+
+Q: Do the systems require a dedicated infrastructure?
+A: The platform can be deployed in cloud environments or integrated with an organization's existing infrastructure depending on the project scope.
+
+Q: Is technical support provided?
+A: Yes. Customers receive onboarding support and ongoing technical assistance depending on the service agreement.

@@ -1,0 +1,25 @@
+Integration Guide Overview
+
+Supported Integration Areas:
+- CRM integrations
+- Messaging channel integrations
+- ERP and database connections
+- Internal workflow systems
+- Reporting and analytics environments
+
+Integration Approach:
+The platform provides API-based connectivity for exchanging customer data, messages, workflow events, and extracted document data.
+
+Typical Steps:
+1. Confirm target systems
+2. Define required data flows
+3. Configure authentication and permissions
+4. Map fields and events
+5. Test integration behavior
+6. Validate production readiness
+
+Common Challenges:
+- Inconsistent legacy data
+- Missing documentation in external systems
+- Permission restrictions
+- Delayed stakeholder approvals

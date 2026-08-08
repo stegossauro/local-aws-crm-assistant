@@ -1,0 +1,18 @@
+Escalation Policy
+
+Overview:
+The escalation policy ensures that unresolved issues are addressed quickly by the appropriate team.
+
+Escalation Levels:
+
+Level 1 – Support Team
+The support team handles standard troubleshooting and operational issues.
+
+Level 2 – Technical Specialists
+If the issue requires deeper system investigation, it is escalated to technical specialists.
+
+Level 3 – Engineering Team
+Critical system issues or platform defects are escalated to the engineering team for resolution.
+
+Communication:
+Customers must receive regular status updates during the escalation process. Major incidents should include a post‑incident report.

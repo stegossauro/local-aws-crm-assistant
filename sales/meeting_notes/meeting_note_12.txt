@@ -1,0 +1,20 @@
+Client: UrbanNest Interiors
+Customer ID: CUST-044
+Date: 2025-04-03 11:30
+Industry: Interior Design
+Country: UAE
+Attendees: Khalid, Solutions Engineer, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed CRM workflow automation and how it fits the client's current process.
+- Client asked about branch-level permissions and whether it can be delivered in phases.
+- Team reviewed expectations around AI chatbot deployment.
+- There was also discussion around document automation.
+- Main concern: the client wants pricing broken down by module
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Share sample onboarding plan
+- Book technical workshop next week
+- Internal note: this may partially duplicate a prior discovery call.

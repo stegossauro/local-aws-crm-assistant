@@ -1,0 +1,19 @@
+Client: Skyline Aviation Services
+Customer ID: CUST-042
+Date: 2025-02-10 12:45
+Industry: Aviation
+Country: UAE
+Attendees: Omar, Support Lead, Client Contact, Operations Lead
+
+Meeting Summary:
+- Discussed branch-level permissions and how it fits the client's current process.
+- Client asked about support SLA expectations and whether it can be delivered in phases.
+- Team reviewed expectations around API integration scope.
+- There was also discussion around WhatsApp integration.
+- Main concern: internal approvals may slow the project
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: A few requirements changed during the discussion.
+
+Next Steps:
+- Provide security and compliance document
+- Book technical workshop next week

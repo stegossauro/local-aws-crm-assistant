@@ -1,0 +1,19 @@
+Client: Skyline Aviation Services
+Customer ID: CUST-042
+Date: 2025-04-11 14:15
+Industry: Aviation
+Country: UAE
+Attendees: Omar, Product Team, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed API integration scope and how it fits the client's current process.
+- Client asked about custom dashboard reporting and whether it can be delivered in phases.
+- Team reviewed expectations around AI chatbot deployment.
+- There was also discussion around document automation.
+- Main concern: the client wants pricing broken down by module
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One attendee joined late, so part of the context had to be repeated.
+
+Next Steps:
+- Arrange pilot scope discussion
+- Share sample onboarding plan

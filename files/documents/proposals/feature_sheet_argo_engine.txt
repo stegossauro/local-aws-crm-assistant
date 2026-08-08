@@ -1,0 +1,22 @@
+Product Feature Sheet: Argo Engine
+
+Overview:
+Argo Engine is a document recognition and extraction platform that processes structured and unstructured files, including scanned PDFs and multi-page documents.
+
+Main Features:
+- OCR for scanned documents
+- Structured field extraction
+- Document classification
+- Metadata extraction
+- Multi-page processing
+- API-based integration
+
+Example Use Cases:
+- Invoice extraction
+- Form digitization
+- Compliance document processing
+- Identity record analysis
+- Batch document workflows
+
+Operational Notes:
+Output quality depends on document clarity, scan quality, and layout consistency.

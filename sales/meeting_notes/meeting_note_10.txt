@@ -1,0 +1,19 @@
+Client: Alpha Trading LLC
+Customer ID: CUST-036
+Date: 2025-03-11 11:00
+Industry: Retail
+Country: UAE
+Attendees: Khalid, Support Lead, Client Contact, Operations Lead
+
+Meeting Summary:
+- Discussed document automation and how it fits the client's current process.
+- Client asked about AI chatbot deployment and whether it can be delivered in phases.
+- Team reviewed expectations around WhatsApp integration.
+- There was also discussion around CRM workflow automation.
+- Main concern: implementation timeline is unclear
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One requirement sounded optional at first but later became mandatory.
+
+Next Steps:
+- Share sample onboarding plan
+- Confirm implementation timeline in writing

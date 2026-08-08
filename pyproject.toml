@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# src-layout, chosen deliberately: the provided dataset lives in folders at the
+# repo root (crm_records/, sales/, tickets/, ...). Keeping application code under
+# src/ means setuptools never mistakes a data folder for a package, and it gives
+# ingestion an unambiguous rule -- code is under src/, everything else is data.
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project]  # this is my project for ONE tech
+name = "crm-assistant"  # my name
+version = "0.1.0"  # here we check all the versions
+description = "LLM-powered CRM assistant with local RAG and AWS Bedrock integration"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    # --- Retrieval (local, no network at query time) ---
+    "faiss-cpu>=1.9.0",           # exact flat index; corpus is ~600 chunks so approximation buys nothing
+    "sentence-transformers>=3.3.0", # BAAI/bge-small-en-v1.5 embeddings, runs offline once cached
+    "rank-bm25>=0.2.2",           # sparse retrieval; catches exact IDs (CUST-019, TKT-041) that dense misses
+
+    # --- Local LLM ---
+    "ollama>=0.4.0",
+
+    # --- Bedrock mode ---
+    "boto3>=1.35.0",
+
+    # --- API + UI ---
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "streamlit>=1.40.0",
+
+    # --- Observability ---
+    "structlog>=24.4.0",
+]
+
+[project.scripts]
+crm-assistant = "crm_assistant.cli:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+    "mypy>=1.13.0",
+    "ruff>=0.8.0",
+    "types-requests",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    # E2E tests hit a real Ollama server; deselected by default so `make test`
+    # stays deterministic and runnable in CI without a GPU or a model download.
+    "e2e: requires a running Ollama instance (deselect with '-m \"not e2e\"')",
+    "aws: makes real Bedrock calls and costs money (deselect with '-m \"not aws\"')",
+]
+addopts = "-m 'not e2e and not aws'"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+# Third-party packages without bundled type stubs. Limited to these specific
+# modules rather than a global ignore, so our own code stays strictly typed.
+[[tool.mypy.overrides]]
+module = [
+    "faiss.*", "rank_bm25.*", "sentence_transformers.*", "ollama.*",
+    "boto3.*", "botocore.*",
+]
+ignore_missing_imports = true
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "PTH"]

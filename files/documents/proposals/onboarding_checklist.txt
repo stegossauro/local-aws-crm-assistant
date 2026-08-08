@@ -1,0 +1,21 @@
+Customer Onboarding Checklist
+
+Pre-Go-Live Checklist:
+- Confirm project scope
+- Validate selected modules
+- Approve messaging channel setup
+- Prepare customer data for migration
+- Confirm integration endpoints
+- Finalize workflow rules
+- Complete user training
+- Review support contacts
+- Approve launch plan
+- Schedule go-live support window
+
+Post-Go-Live Checklist:
+- Verify user access
+- Review early usage metrics
+- Confirm workflow behavior
+- Track support issues
+- Gather customer feedback
+- Plan optimization follow-up

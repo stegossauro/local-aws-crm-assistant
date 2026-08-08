@@ -1,0 +1,19 @@
+Client: Skyline Aviation Services
+Customer ID: CUST-042
+Date: 2025-03-22 15:30
+Industry: Aviation
+Country: UAE
+Attendees: Omar, Support Lead, Client Contact, Operations Lead
+
+Meeting Summary:
+- Discussed document automation and how it fits the client's current process.
+- Client asked about support SLA expectations and whether it can be delivered in phases.
+- Team reviewed expectations around data migration planning.
+- There was also discussion around CRM workflow automation.
+- Main concern: they want minimal disruption during rollout
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One attendee joined late, so part of the context had to be repeated.
+
+Next Steps:
+- Share sample onboarding plan
+- Confirm implementation timeline in writing

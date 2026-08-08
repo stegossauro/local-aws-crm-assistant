@@ -1,0 +1,51 @@
+lead_id,company_name,contact_name,email,interest_area,budget_range,urgency,lead_source,status,notes
+LEAD-001,Nova Foods LLC,Zain Haddad,zain.haddad@novafoodsllc.com,CRM implementation,Below 5k,High,Website,Nurturing,Asked for demo next week.
+LEAD-002,Urban Stay Hotels,Hassan Faris,hassan.faris@urbanstayhotels.com,AI chatbot,20k-50k,Medium,Website,Proposal Sent,Interested in Arabic support and onboarding timeline.
+LEAD-003,BrightCare Clinics,Dana Mahmoud,dana.mahmoud@brightcareclinics.com,AI chatbot,5k-10k,High,Partner,New,Main concern is migration from current system.
+LEAD-004,Delta Logistics FZE,Lina Saeed,lina.saeed@deltalogisticsfze.com,WhatsApp integration,10k-20k,Medium,LinkedIn,Contacted,Comparing with another vendor.
+LEAD-005,Pearl Fashion House,Dana Rahman,dana.rahman@pearlfashionhouse.com,Support portal,10k-20k,Low,Inbound email,Contacted,Asked for demo next week.
+LEAD-006,Gulf Auto Parts,Alya Faris,alya.faris@gulfautoparts.com,Custom workflow automation,10k-20k,Medium,Inbound email,Closed Lost,Requested proposal after internal review.
+LEAD-007,Skyline Properties,Fatima Saeed,fatima.saeed@skylineproperties.com,WhatsApp integration,5k-10k,Low,Inbound email,Demo Scheduled,Interested but budget approval pending.
+LEAD-008,EduSpark Academy,Zain Hamdan,zain.hamdan@edusparkacademy.com,AI chatbot,Below 5k,High,Conference,Qualified,Requested proposal after internal review.
+LEAD-009,MediCore Labs,Omar Yasin,omar.yasin@medicorelabs.com,CRM implementation,Below 5k,High,Inbound email,Nurturing,Requested proposal after internal review.
+LEAD-010,Desert Bloom Events,Jad Nasser,jad.nasser@desertbloomevents.com,Lead management,50k+,Medium,Website,Contacted,Comparing with another vendor.
+LEAD-011,BlueWave Shipping,Reem Salim,reem.salim@bluewaveshipping.com,Dashboard analytics,50k+,High,Conference,Demo Scheduled,Main concern is migration from current system.
+LEAD-012,Apex Legal Consultants,Mariam Nasser,mariam.nasser@apexlegalconsultan.com,Lead management,10k-20k,Low,Inbound email,Contacted,Interested but budget approval pending.
+LEAD-013,Green Basket Market,Lina Faris,lina.faris@greenbasketmarket.com,Dashboard analytics,5k-10k,High,LinkedIn,Closed Won,Main concern is migration from current system.
+LEAD-014,Orion Security Systems,Reem Salim,reem.salim@orionsecuritysyste.com,Lead management,20k-50k,High,Referral,Qualified,Main concern is migration from current system.
+LEAD-015,Sunrise Dental Group,Dana Malik,dana.malik@sunrisedentalgroup.com,Custom workflow automation,10k-20k,High,Conference,Proposal Sent,Needs pricing for 3 branches.
+LEAD-016,Atlas Manufacturing,Rami Rahman,rami.rahman@atlasmanufacturing.com,Support portal,5k-10k,Low,Conference,Qualified,Comparing with another vendor.
+LEAD-017,CloudNest Technologies,Fatima Khan,fatima.khan@cloudnesttechnolog.com,Custom workflow automation,50k+,Medium,Inbound email,Nurturing,Needs pricing for 3 branches.
+LEAD-018,ZenFit Wellness,Jad Ali,jad.ali@zenfitwellness.com,CRM implementation,20k-50k,High,Inbound email,Closed Won,Main concern is migration from current system.
+LEAD-019,Falcon Travel & Tours,Tariq Qureshi,tariq.qureshi@falcontravelandtou.com,Lead management,20k-50k,Low,LinkedIn,Contacted,Wants WhatsApp and CRM integration.
+LEAD-020,Cedar Home Decor,Nabil Rahman,nabil.rahman@cedarhomedecor.com,Document automation,50k+,Low,Website,New,Needs pricing for 3 branches.
+LEAD-021,PrimeBuild Contracting,Dana George,dana.george@primebuildcontract.com,CRM implementation,Below 5k,Low,Inbound email,Closed Won,Needs pricing for 3 branches.
+LEAD-022,Silverline Insurance,Bilal Malik,bilal.malik@silverlineinsuranc.com,Document automation,20k-50k,Low,Website,Closed Lost,Interested but budget approval pending.
+LEAD-023,FreshKart Distribution,Reem Yasin,reem.yasin@freshkartdistribut.com,AI chatbot,5k-10k,Low,Partner,Nurturing,Comparing with another vendor.
+LEAD-024,Royal Pearl Restaurants,Reem Rahman,reem.rahman@royalpearlrestaura.com,CRM implementation,5k-10k,High,Referral,Qualified,Asked for demo next week.
+LEAD-025,Nexa Telecom Solutions,Samir Ali,samir.ali@nexatelecomsolutio.com,AI chatbot,10k-20k,High,Referral,Qualified,Requested proposal after internal review.
+LEAD-026,CareBridge Pharmacy,Samir Saeed,samir.saeed@carebridgepharmacy.com,Document automation,5k-10k,High,LinkedIn,Proposal Sent,Main concern is migration from current system.
+LEAD-027,Vertex Media Studio,Layla Saeed,layla.saeed@vertexmediastudio.com,Lead management,10k-20k,High,Website,New,Comparing with another vendor.
+LEAD-028,Harbor Marine Services,Reem Malik,reem.malik@harbormarineservic.com,Document automation,20k-50k,High,Referral,Nurturing,Interested in Arabic support and onboarding timeline.
+LEAD-029,Insight Accounting,Noor George,noor.george@insightaccounting.com,Lead management,5k-10k,Medium,LinkedIn,Closed Lost,Asked for demo next week.
+LEAD-030,RapidFix Maintenance,Reem Nasser,reem.nasser@rapidfixmaintenanc.com,AI chatbot,Below 5k,Medium,Partner,Proposal Sent,Interested but budget approval pending.
+LEAD-031,Luna Beauty Clinics,Sara Mahmoud,sara.mahmoud@lunabeautyclinics.com,Document automation,Below 5k,High,Conference,Closed Lost,Main concern is migration from current system.
+LEAD-032,Metro Laundry Services,Layla Salim,layla.salim@metrolaundryservic.com,WhatsApp integration,5k-10k,Low,Website,Qualified,Interested but budget approval pending.
+LEAD-033,EverGrow Farms,Bilal Haddad,bilal.haddad@evergrowfarms.com,Lead management,10k-20k,Low,Inbound email,Qualified,Asked for demo next week.
+LEAD-034,Pioneer Tech Supplies,Ahmed George,ahmed.george@pioneertechsupplie.com,WhatsApp integration,20k-50k,Low,LinkedIn,New,Comparing with another vendor.
+LEAD-035,Majestic Furniture,Yousef Aziz,yousef.aziz@majesticfurniture.com,Support portal,50k+,Medium,Referral,Closed Won,Needs pricing for 3 branches.
+LEAD-036,TrustLine Brokers,Lina Nasser,lina.nasser@trustlinebrokers.com,Lead management,50k+,High,Conference,Qualified,Needs pricing for 3 branches.
+LEAD-037,SwiftParcel Express,Hassan Ali,hassan.ali@swiftparcelexpress.com,Lead management,5k-10k,High,Website,Qualified,Needs pricing for 3 branches.
+LEAD-038,Elite Motors Garage,Omar Yasin,omar.yasin@elitemotorsgarage.com,AI chatbot,50k+,Low,Referral,Closed Lost,Interested in Arabic support and onboarding timeline.
+LEAD-039,Optima HR Solutions,Dana Noor,dana.noor@optimahrsolutions.com,Support portal,10k-20k,Low,Website,Closed Lost,Asked for demo next week.
+LEAD-040,Vista International School,Samir Salim,samir.salim@vistainternational.com,Document automation,50k+,High,Inbound email,Proposal Sent,Comparing with another vendor.
+LEAD-041,EcoPure Water Systems,Nabil Ali,nabil.ali@ecopurewatersystem.com,Lead management,50k+,Low,Partner,Demo Scheduled,Wants WhatsApp and CRM integration.
+LEAD-042,Mosaic Design Studio,Nabil Haddad,nabil.haddad@mosaicdesignstudio.com,AI chatbot,20k-50k,Medium,Referral,Contacted,Wants WhatsApp and CRM integration.
+LEAD-043,NorthStar Energy Services,Salma Salim,salma.salim@northstarenergyser.com,Dashboard analytics,Below 5k,Low,Partner,Nurturing,Needs pricing for 3 branches.
+LEAD-044,Aura Spa & Wellness,Khalid Haddad,khalid.haddad@auraspaandwellness.com,Support portal,Below 5k,Medium,Conference,Qualified,Wants WhatsApp and CRM integration.
+LEAD-045,Golden Grain Bakers,Sara Mahmoud,sara.mahmoud@goldengrainbakers.com,Custom workflow automation,10k-20k,Medium,LinkedIn,Nurturing,Requested proposal after internal review.
+LEAD-046,MedLink Diagnostics,Rami Nasser,rami.nasser@medlinkdiagnostics.com,Document automation,50k+,Medium,Conference,New,Main concern is migration from current system.
+LEAD-047,Beacon Retail Group,Zain Ali,zain.ali@beaconretailgroup.com,Dashboard analytics,50k+,Low,Website,Proposal Sent,Interested in Arabic support and onboarding timeline.
+LEAD-048,SmartServe Catering,Rami Malik,rami.malik@smartservecatering.com,CRM implementation,5k-10k,Medium,LinkedIn,Closed Won,Comparing with another vendor.
+LEAD-049,BlueOrbit Electronics,Tariq Haddad,tariq.haddad@blueorbitelectroni.com,Lead management,10k-20k,Low,Referral,New,Needs pricing for 3 branches.
+LEAD-050,Summit Freight Partners,Salma Salim,salma.salim@summitfreightpartn.com,CRM implementation,Below 5k,Medium,Website,Proposal Sent,Interested in Arabic support and onboarding timeline.

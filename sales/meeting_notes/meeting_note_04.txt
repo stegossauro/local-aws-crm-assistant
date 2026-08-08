@@ -1,0 +1,20 @@
+Client: Desert Bloom Cosmetics
+Customer ID: CUST-019
+Date: 2025-04-18 14:00
+Industry: Beauty
+Country: UAE
+Attendees: Maya, Support Lead, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed data migration planning and how it fits the client's current process.
+- Client asked about document automation and whether it can be delivered in phases.
+- Team reviewed expectations around WhatsApp integration.
+- There was also discussion around API integration scope.
+- Main concern: they want minimal disruption during rollout
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One requirement sounded optional at first but later became mandatory.
+
+Next Steps:
+- Send revised proposal by Thursday
+- Book technical workshop next week
+- Extra note: client said go-live should happen in 2 weeks.

@@ -1,0 +1,19 @@
+Client: WestGate Electronics
+Customer ID: CUST-041
+Date: 2025-03-06 11:45
+Industry: Electronics
+Country: Kuwait
+Attendees: Sara, Solutions Engineer, Client Contact, Branch Supervisor
+
+Meeting Summary:
+- Discussed WhatsApp integration and how it fits the client's current process.
+- Client asked about custom dashboard reporting and whether it can be delivered in phases.
+- Team reviewed expectations around branch-level permissions.
+- There was also discussion around support SLA expectations.
+- Main concern: their current data quality is poor
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One requirement sounded optional at first but later became mandatory.
+
+Next Steps:
+- Book technical workshop next week
+- Prepare branch-level dashboard mockup

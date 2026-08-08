@@ -1,0 +1,27 @@
+Support SLA Policy
+
+Overview:
+This document defines the service-level agreement (SLA) for technical support provided to customers using the platform services.
+
+Response Time Targets:
+Critical Issues:
+• First response within 2 hours
+• Resolution target within 24 hours
+
+High Priority Issues:
+• First response within 6 hours
+• Resolution target within 48 hours
+
+Medium Priority Issues:
+• First response within 1 business day
+• Resolution target within 3 business days
+
+Low Priority Issues:
+• First response within 2 business days
+• Resolution target within 5 business days
+
+Support Availability:
+Standard support is available Monday to Friday during business hours. Enterprise support agreements may include extended availability.
+
+Escalation:
+If a critical issue cannot be resolved within the target window, the issue must be escalated to the engineering team and a status update must be sent to the customer.

@@ -1,0 +1,16 @@
+Pricing FAQ
+
+Q: How is pricing structured?
+A: Pricing depends on the services selected, number of users, automation workflows, and integrations required. Some customers use a modular pricing model where each service component is priced separately.
+
+Q: Are there setup costs?
+A: In many implementations there is a one-time setup fee to configure integrations, workflows, and data migration.
+
+Q: Is pricing based on usage or subscription?
+A: Most services operate on a subscription basis with optional usage-based components for messaging or document processing.
+
+Q: Are discounts available for larger deployments?
+A: Yes. Enterprise customers deploying multiple services may receive volume discounts or custom pricing agreements.
+
+Q: Can pricing change depending on integrations?
+A: Yes. Complex integrations or custom modules may increase implementation costs.

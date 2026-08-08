@@ -1,0 +1,51 @@
+customer_id,company_name,industry,country,contact_name,contact_email,phone,company_size,current_status,plan_interest,lead_source,created_at,assigned_sales_rep
+CUST-001,Alpha Trading LLC,Retail,UAE,Ahmed Khan,ahmed.khan@alphatrading.ae,+971-50-410-1001,55,Lead,CRM + WhatsApp Integration,Website,2025-01-12,Sara
+CUST-002,BrightCare Clinics,Healthcare,UAE,Lina Noor,lina.noor@brightcare.ae,+971-50-410-1002,120,Qualified Lead,CRM + AI Chatbot,Referral,2025-01-18,Omar
+CUST-003,NovaFoods Distribution,FMCG,Saudi Arabia,Rami Salim,rami.salim@novafoods.sa,+966-55-410-1003,230,Proposal Sent,CRM Automation,LinkedIn,2025-01-20,Maya
+CUST-004,UrbanStay Hotels,Hospitality,UAE,Maya George,maya.george@urbanstay.ae,+971-50-410-1004,85,Contacted,AI Support Assistant,Website,2025-01-21,Khalid
+CUST-005,GreenField Logistics,Logistics,Qatar,Samir Haddad,samir.haddad@greenfieldlogistics.qa,+974-55-410-1005,310,Lead,CRM + Analytics Dashboard,Cold Outreach,2025-01-22,Sara
+CUST-006,BlueWave Real Estate,Real Estate,UAE,Nour Alami,nour.alami@bluewaveprop.ae,+971-50-410-1006,95,Qualified Lead,Sales CRM,Referral,2025-01-24,Omar
+CUST-007,Orbit Tech Supplies,Technology,Oman,Yousef Rahman,yousef.rahman@orbittech.om,+968-90-410-1007,40,Demo Scheduled,CRM + Ticketing,Website,2025-01-25,Maya
+CUST-008,Sunrise Education Group,Education,UAE,Huda Rashid,huda.rashid@sunriseedu.ae,+971-50-410-1008,160,Lead,Student/Parent CRM,Email Campaign,2025-01-27,Khalid
+CUST-009,EverFresh Markets,Retail,Kuwait,Tariq Nasser,tariq.nasser@everfresh.kw,+965-90-410-1009,140,Proposal Sent,CRM + Loyalty Module,LinkedIn,2025-01-29,Sara
+CUST-010,MedCore Pharmacy,Healthcare,Bahrain,Dana Fakhri,dana.fakhri@medcorepharmacy.bh,+973-33-410-1010,70,Contacted,CRM + WhatsApp API,Website,2025-01-30,Omar
+CUST-011,PrimeBuild Contracting,Construction,UAE,Fadi Mansour,fadi.mansour@primebuild.ae,+971-50-410-1011,260,Negotiation,Sales Pipeline CRM,Referral,2025-02-01,Maya
+CUST-012,Apex Legal Advisors,Professional Services,UAE,Sahar Malik,sahar.malik@apexlegal.ae,+971-50-410-1012,35,Lead,Document Automation + CRM,Website,2025-02-02,Khalid
+CUST-013,SilverLine Auto Parts,Automotive,Saudi Arabia,Hassan Qureshi,hassan.qureshi@silverlineauto.sa,+966-55-410-1013,180,Qualified Lead,CRM + Inventory Alerts,Cold Outreach,2025-02-03,Sara
+CUST-014,Coral Bay Resorts,Hospitality,Oman,Amina Yusuf,amina.yusuf@coralbay.om,+968-90-410-1014,220,Demo Scheduled,Guest Support AI Assistant,Referral,2025-02-04,Omar
+CUST-015,TrustOne Insurance,Insurance,UAE,Karim Saleh,karim.saleh@trustoneinsure.ae,+971-50-410-1015,145,Lead,CRM + Claims Workflow,LinkedIn,2025-02-05,Maya
+CUST-016,MetroFit Gyms,Fitness,Qatar,Nadia Faris,nadia.faris@metrofit.qa,+974-55-410-1016,60,Proposal Sent,Member CRM + Automations,Website,2025-02-06,Khalid
+CUST-017,PeakLine Manufacturing,Manufacturing,UAE,Imran Sadiq,imran.sadiq@peakline.ae,+971-50-410-1017,420,Qualified Lead,CRM + Service Desk,Trade Show,2025-02-07,Sara
+CUST-018,CloudNest Solutions,Technology,Saudi Arabia,Rana Jaber,rana.jaber@cloudnest.sa,+966-55-410-1018,75,Contacted,Internal Knowledge Assistant,Email Campaign,2025-02-08,Omar
+CUST-019,Desert Bloom Cosmetics,Beauty,UAE,Leen Hamdan,leen.hamdan@desertbloom.ae,+971-50-410-1019,110,Lead,E-commerce CRM,Instagram Campaign,2025-02-09,Maya
+CUST-020,Horizon Cargo Services,Logistics,Bahrain,Adel Matar,adel.matar@horizoncargo.bh,+973-33-410-1020,200,Negotiation,CRM + Shipment Notifications,Referral,2025-02-10,Khalid
+CUST-021,CitySpark Events,Events,UAE,Reem Taha,reem.taha@cityspark.ae,+971-50-410-1021,28,Lead,CRM + Campaign Tracking,Website,2025-02-11,Sara
+CUST-022,OakBridge Finance,Financial Services,UAE,Walid Nabil,walid.nabil@oakbridgefinance.ae,+971-50-410-1022,88,Qualified Lead,CRM + Lead Scoring,LinkedIn,2025-02-12,Omar
+CUST-023,AquaPure Water Co,Utilities,Qatar,Sami Qattan,sami.qattan@aquapure.qa,+974-55-410-1023,130,Contacted,Customer Support Portal,Cold Outreach,2025-02-13,Maya
+CUST-024,Elite Dental Center,Healthcare,UAE,Dr. Farah Omari,farah.omari@elitedental.ae,+971-50-410-1024,45,Demo Scheduled,CRM + Appointment Automation,Referral,2025-02-14,Khalid
+CUST-025,NorthStar Security,Security Services,Saudi Arabia,Ziad Merhi,ziad.merhi@northstarsecurity.sa,+966-55-410-1025,340,Proposal Sent,CRM + Ticket Escalation,Website,2025-02-15,Sara
+CUST-026,MarketHive Media,Marketing,UAE,Yara Nasser,yara.nasser@markethive.ae,+971-50-410-1026,52,Lead,Client CRM + Reporting,LinkedIn,2025-02-16,Omar
+CUST-027,FreshFork Restaurants,Food Service,UAE,Majed Ayoub,majed.ayoub@freshfork.ae,+971-50-410-1027,98,Contacted,CRM + Feedback Analysis,Instagram Campaign,2025-02-17,Maya
+CUST-028,GulfBridge Shipping,Logistics,Kuwait,Saad Alenezi,saad.alenezi@gulfbridge.kw,+965-90-410-1028,390,Negotiation,CRM + Operations Dashboard,Trade Show,2025-02-18,Khalid
+CUST-029,VisionWorks Optics,Retail,Bahrain,Hiba Kassem,hiba.kassem@visionworks.bh,+973-33-410-1029,65,Qualified Lead,CRM + Loyalty Program,Website,2025-02-19,Sara
+CUST-030,NextEra Consultants,Consulting,UAE,Joseph Dsouza,joseph.dsouza@nextera.ae,+971-50-410-1030,22,Lead,CRM + Proposal Generator,Email Campaign,2025-02-20,Omar
+CUST-031,SafeHands Home Care,Healthcare,Qatar,Mariam Issa,mariam.issa@safehands.qa,+974-55-410-1031,58,Demo Scheduled,CRM + Call Center AI,Referral,2025-02-21,Maya
+CUST-032,TerraNova Agriculture,Agriculture,Saudi Arabia,Basel Hariri,basel.hariri@terranovaagri.sa,+966-55-410-1032,175,Lead,Field Sales CRM,Cold Outreach,2025-02-22,Khalid
+CUST-033,LoopPay Technologies,Fintech,UAE,Sarah Elamin,sarah.elamin@looppay.ae,+971-50-410-1033,115,Qualified Lead,CRM + KYC Workflow,Website,2025-02-23,Sara
+CUST-034,HarborView Marinas,Travel & Leisure,Oman,Qais Latif,qais.latif@harborview.om,+968-90-410-1034,48,Contacted,Customer Service Assistant,LinkedIn,2025-02-24,Omar
+CUST-035,GoldenPalm Supermarket,Retail,UAE,Nabil Azmi,nabil.azmi@goldenpalm.ae,+971-50-410-1035,210,Proposal Sent,CRM + Promotions Engine,Referral,2025-02-25,Maya
+CUST-036,Alpha Trading LLC,Retail,UAE,Ahmed Khan,ahmed@alphatrading.ae,+971-50-410-1036,55,Qualified Lead,CRM + WhatsApp Integration,Manual Import,2025-02-26,Khalid
+CUST-037,CoreAxis HR Solutions,HR Services,UAE,Noha Shaker,noha.shaker@coreaxishr.ae,+971-50-410-1037,33,Lead,CRM + Recruitment Workflow,Website,2025-02-27,Sara
+CUST-038,Vertex Telecom,Telecommunications,Saudi Arabia,Faisal Noor,faisal.noor@vertextelecom.sa,+966-55-410-1038,510,Negotiation,Enterprise CRM + SLA Tracking,Trade Show,2025-02-28,Omar
+CUST-039,Moonlight Fashion,Retail,Qatar,Alya Karim,alya.karim@moonlightfashion.qa,+974-55-410-1039,72,Contacted,CRM + Customer Segmentation,Instagram Campaign,2025-03-01,Maya
+CUST-040,HealPoint Labs,Healthcare,UAE,Dr. Tamer Younis,tamer.younis@healpointlabs.ae,+971-50-410-1040,155,Qualified Lead,CRM + Document Processing,Referral,2025-03-02,Khalid
+CUST-041,WestGate Electronics,Electronics,Kuwait,Omar Bader,omar.bader@westgateelectronics.kw,+965-90-410-1041,190,Lead,CRM + After-Sales Support,Cold Outreach,2025-03-03,Sara
+CUST-042,Skyline Aviation Services,Aviation,UAE,Salma Idris,salma.idris@skylineaviation.ae,+971-50-410-1042,275,Demo Scheduled,Service Desk + CRM,LinkedIn,2025-03-04,Omar
+CUST-043,Beacon Learning Center,Education,Bahrain,Rashed Alawi,rashed.alawi@beaconlearning.bh,+973-33-410-1043,44,Proposal Sent,CRM + Student Engagement,Website,2025-03-05,Maya
+CUST-044,UrbanNest Interiors,Interior Design,UAE,Haneen Zaki,haneen.zaki@urbannest.ae,+971-50-410-1044,26,Lead,CRM + Quote Automation,Referral,2025-03-06,Khalid
+CUST-045,QuickMed Distribution,Healthcare,Saudi Arabia,Sameh Fawzi,sameh.fawzi@quickmed.sa,+966-55-410-1045,320,Negotiation,CRM + Sales Forecasting,Trade Show,2025-03-07,Sara
+CUST-046,DeltaEnergy Systems,Energy,Qatar,Jawad Hussein,jawad.hussein@deltaenergy.qa,+974-55-410-1046,410,Contacted,CRM + Field Service Workflows,Cold Outreach,2025-03-08,Omar
+CUST-047,PaperTrail Stationery,Retail,UAE,Mona Jalal,mona.jalal@papertrail.ae,+971-50-410-1047,18,Lead,Starter CRM,Website,2025-03-09,Maya
+CUST-048,SwiftServe Laundry,Home Services,UAE,Haider Abbas,haider.abbas@swiftserve.ae,+971-50-410-1048,38,Qualified Lead,CRM + WhatsApp Booking Flow,Instagram Campaign,2025-03-10,Khalid
+CUST-049,Inspire Properties Group,Real Estate,Saudi Arabia,Dalia Murad,dalia.murad@inspireproperties.sa,+966-55-410-1049,240,Proposal Sent,CRM + Broker Management,Referral,2025-03-11,Sara
+CUST-050,ZenCare Wellness,Fitness & Wellness,UAE,Shirin Adel,shirin.adel@zencarewellness.ae,+971-50-410-1050,67,Lead,CRM + Client Retention Automation,LinkedIn,2025-03-12,Omar

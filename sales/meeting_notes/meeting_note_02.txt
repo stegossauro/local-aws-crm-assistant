@@ -1,0 +1,19 @@
+Client: Inspire Properties Group
+Customer ID: CUST-049
+Date: 2025-03-14 13:00
+Industry: Real Estate
+Country: Saudi Arabia
+Attendees: Sara, Support Lead, Client Contact, Branch Supervisor
+
+Meeting Summary:
+- Discussed custom dashboard reporting and how it fits the client's current process.
+- Client asked about WhatsApp integration and whether it can be delivered in phases.
+- Team reviewed expectations around API integration scope.
+- There was also discussion around support SLA expectations.
+- Main concern: their current data quality is poor
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: One requirement sounded optional at first but later became mandatory.
+
+Next Steps:
+- Send integration checklist
+- Confirm implementation timeline in writing

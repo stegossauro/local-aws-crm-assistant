@@ -1,0 +1,19 @@
+Data Security Policy
+
+Overview:
+This policy outlines the security principles followed when handling customer data across platform services.
+
+Data Protection Principles:
+• Customer data must be stored in secure environments.
+• Access to sensitive data must be restricted to authorized personnel.
+• All API communication should use encrypted connections.
+• Logs and system activity must be monitored for unusual behavior.
+
+Data Handling:
+Customer records, messages, and documents processed through the platform may contain sensitive information. Systems must enforce access controls and audit logging.
+
+Security Reviews:
+Infrastructure and integrations should undergo periodic security reviews. Any detected vulnerabilities must be addressed immediately.
+
+Incident Response:
+In the event of a data security incident, the internal security team must be notified immediately and an investigation must begin.

@@ -1,0 +1,19 @@
+Client: FreshFork Restaurants
+Customer ID: CUST-027
+Date: 2025-04-21 16:30
+Industry: Food Service
+Country: UAE
+Attendees: Maya, Support Lead, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed CRM workflow automation and how it fits the client's current process.
+- Client asked about custom dashboard reporting and whether it can be delivered in phases.
+- Team reviewed expectations around lead assignment rules.
+- There was also discussion around API integration scope.
+- Main concern: staff training is a major concern
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Send integration checklist
+- Confirm implementation timeline in writing

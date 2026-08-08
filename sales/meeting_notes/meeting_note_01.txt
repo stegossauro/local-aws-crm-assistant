@@ -1,0 +1,19 @@
+Client: NorthStar Security
+Customer ID: CUST-025
+Date: 2025-04-01 11:30
+Industry: Security Services
+Country: Saudi Arabia
+Attendees: Sara, Solutions Engineer, Client Contact, Branch Supervisor
+
+Meeting Summary:
+- Discussed branch-level permissions and how it fits the client's current process.
+- Client asked about custom dashboard reporting and whether it can be delivered in phases.
+- Team reviewed expectations around data migration planning.
+- There was also discussion around support SLA expectations.
+- Main concern: data hosting needs legal review
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: Some parts of the call were rushed.
+
+Next Steps:
+- Arrange pilot scope discussion
+- Provide security and compliance document

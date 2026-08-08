@@ -1,0 +1,16 @@
+Integrations FAQ
+
+Q: Can the messaging platform integrate with CRM systems?
+A: Yes. AllMessage can connect with CRM systems to provide conversation history and customer data during interactions.
+
+Q: Do AI Agents connect to internal databases?
+A: AI Agents can access internal systems through APIs to read or update records as part of automated workflows.
+
+Q: Can Argo Engine send extracted data directly to other systems?
+A: Yes. Extracted document data can be transmitted to databases, CRM platforms, or workflow automation systems.
+
+Q: Is custom integration supported?
+A: Yes. Organizations can build integrations using the platform APIs.
+
+Q: Can the system work with existing enterprise software?
+A: Most implementations include integration with ERP systems, ticketing tools, or internal operational software.

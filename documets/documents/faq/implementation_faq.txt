@@ -1,0 +1,16 @@
+Implementation FAQ
+
+Q: How long does implementation take?
+A: Typical implementation can take between two and four weeks depending on system complexity and required integrations.
+
+Q: Do customers receive onboarding support?
+A: Yes. Implementation includes onboarding sessions and training for operational teams.
+
+Q: What preparation is required before deployment?
+A: Organizations should prepare existing data, define workflows, and identify system integration requirements.
+
+Q: Is data migration supported?
+A: Yes. CRM deployments typically include migration of existing customer and lead data.
+
+Q: Are workflow automations configured during implementation?
+A: Automation workflows are normally configured during the setup phase based on business requirements.

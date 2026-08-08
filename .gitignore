@@ -1,0 +1,40 @@
+# --- Secrets: never commit real credentials or account identifiers ---
+.env
+.env.local
+*.pem
+credentials
+**/collection_endpoint.txt
+.aws/
+
+# --- Not mine to publish: the hiring brief is the employer's document. The
+# repository documents the solution, not the question paper. ---
+*.pdf
+
+# --- Local editor and agent configuration ---
+.vscode/
+.idea/
+.claude/
+
+# --- Build / env ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Generated index (rebuild with `make ingest`) ---
+.index/
+
+# --- Local AWS spend ledger (measured usage, not a secret, but not shared) ---
+.usage/
+
+# --- Tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- OS ---
+.DS_Store

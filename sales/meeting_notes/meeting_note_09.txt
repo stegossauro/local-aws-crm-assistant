@@ -1,0 +1,19 @@
+Client: FreshFork Restaurants
+Customer ID: CUST-027
+Date: 2025-02-12 14:15
+Industry: Food Service
+Country: UAE
+Attendees: Maya, Product Team, Client Contact, Client Contact, Operations Lead
+
+Meeting Summary:
+- Discussed WhatsApp integration and how it fits the client's current process.
+- Client asked about document automation and whether it can be delivered in phases.
+- Team reviewed expectations around branch-level permissions.
+- There was also discussion around support SLA expectations.
+- Main concern: staff training is a major concern
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Confirm implementation timeline in writing
+- Provide security and compliance document

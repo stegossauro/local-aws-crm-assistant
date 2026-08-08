@@ -1,0 +1,20 @@
+Client: CloudNest Solutions
+Customer ID: CUST-018
+Date: 2025-02-19 12:30
+Industry: Technology
+Country: Saudi Arabia
+Attendees: Omar, Product Team, Client Contact, Finance Manager
+
+Meeting Summary:
+- Discussed WhatsApp integration and how it fits the client's current process.
+- Client asked about support SLA expectations and whether it can be delivered in phases.
+- Team reviewed expectations around document automation.
+- There was also discussion around lead assignment rules.
+- Main concern: they want minimal disruption during rollout
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Confirm implementation timeline in writing
+- Arrange pilot scope discussion
+- Extra note: timeline may actually be 4 to 6 weeks because of approvals.

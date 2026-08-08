@@ -1,0 +1,19 @@
+Client: Coral Bay Resorts
+Customer ID: CUST-014
+Date: 2025-02-20 12:45
+Industry: Hospitality
+Country: Oman
+Attendees: Omar, Solutions Engineer, Client Contact, IT Manager
+
+Meeting Summary:
+- Discussed custom dashboard reporting and how it fits the client's current process.
+- Client asked about support SLA expectations and whether it can be delivered in phases.
+- Team reviewed expectations around lead assignment rules.
+- There was also discussion around WhatsApp integration.
+- Main concern: data hosting needs legal review
+- General impression: client is interested, but wants clearer delivery expectations.
+- Notes: There may be overlap with notes from a previous call.
+
+Next Steps:
+- Book technical workshop next week
+- Share sample onboarding plan
